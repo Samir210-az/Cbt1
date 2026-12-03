@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
-    <title>AN Psixoloji Dəstək | CBT Klinik Qiymətləndirmə</title>
+    <title>CBT Klinik Qiymətləndirmə</title>
     <meta name="description" content="Koqnitiv-davranış yanaşması üzrə klinik qiymətləndirmə, mütəxəssislər üçün.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://cbt.aze-ai.az/">
@@ -132,7 +132,7 @@
     </div>
 
     <div class="header-card">
-        <div class="logo"><img id="brandLogo" src="logo.png" alt="AN Psixoloji Dəstək Mərkəzi"><div><h2>AN Psixoloji Dəstək Mərkəzi</h2><p>CBT əsaslı klinik qiymətləndirmə</p></div></div>
+        <div class="logo"><img id="brandLogo" src="logo.png" alt="Logo"><div><h2>SECURITY GROUP</h2><p>CBT əsaslı klinik qiymətləndirmə</p></div></div>
         <div class="info-form">
             <div><input type="text" id="childName" name="cbt_child_name" placeholder="Ad" list="existingNames" autocomplete="off"></div>
             <datalist id="existingNames"></datalist>
@@ -158,7 +158,7 @@
     
     <button id="calculateBtn" class="btn-calc"><i class="fas fa-chart-line"></i> Klinik analiz & şkala hesabla</button>
     <div id="resultsArea" class="results-box"></div>
-    <footer>© AN Psixoloji Dəstək Mərkəzi | Lisenziyalı versiya</footer>
+    <footer>© SECURITY GROUP | Lisenziyalı versiya</footer>
 </div>
 </div>
 
@@ -654,7 +654,7 @@ let html = '<div class="res-head"><i class="fas fa-chart-line"></i>Klinik analiz
             let content = document.getElementById('resultsArea').cloneNode(true);
             content.querySelectorAll('.no-export').forEach(function(el){ el.remove(); });
             const reportCss = 'body{font-family:Inter,Arial,sans-serif;padding:24px;color:#1a2233;max-width:820px;margin:0 auto}.res-head{background:#2B5EA8;color:#fff;padding:14px;border-radius:12px;text-align:center;font-weight:700;margin-bottom:14px}.domain-card{border:1px solid #d5dbe8;border-left:8px solid;border-radius:12px;padding:14px;margin-bottom:14px}.domain-top{display:flex;justify-content:space-between;gap:10px}.domain-name{font-weight:700;font-size:1.1rem}.domain-pct{font-weight:800;font-size:1.6rem;color:var(--c)}.level-pill{display:inline-block;margin-top:8px;padding:4px 12px;border-radius:40px;border:1px solid var(--c);font-size:0.85rem;font-weight:700}.scale-bar{background:#e3e8f2;border-radius:8px;height:10px;margin:12px 0}.scale-fill{height:10px;border-radius:8px}.psych-box,.parent-box{padding:12px;border-radius:8px;margin-top:10px;line-height:1.5;font-size:0.92rem}.psych-box{background:#e6f7f4;border-left:4px solid #2DD4BF}.parent-box{background:#e8f0fe;border-left:4px solid #3B82F6}.psych-box strong,.parent-box strong{display:block;margin-bottom:4px}.res-total{border:1px solid #d5dbe8;border-radius:12px;padding:14px}.total-value{font-weight:800;font-size:1.3rem}';
-            let finalHtml = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>CBT '+name+' '+surname+'</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>'+reportCss+'</style></head><body><h2>AN Psixoloji Dəstək Mərkəzi</h2><p><strong>Uşaq:</strong> '+name+' '+surname+' | <strong>Yaş:</strong> '+document.getElementById('childAge').value+' | <strong>Psixoloq:</strong> '+document.getElementById('specialist').value+' | <strong>Tarix:</strong> '+new Date().toLocaleString()+'</p><hr>'+content.innerHTML+'<div style="margin-top:25px;padding:18px;background:#f0f9f4;border-radius:32px;"><strong>🧾 Psixoloqun rəyi:</strong><br>'+comment.replace(/\n/g,'<br>')+'</div><div style="margin-top:25px"><strong>✍️ Psixoloqun imzası:</strong><br>'+(sigData ? '<img src="'+sigData+'" style="max-width:320px;height:auto;border-bottom:1px solid #333">' : '<div style="height:70px;border-bottom:1px solid #333;max-width:320px"></div>')+'<br><small>'+document.getElementById('specialist').value+' · '+new Date().toLocaleDateString()+'</small></div></body></html>';
+            let finalHtml = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>CBT '+name+' '+surname+'</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>'+reportCss+'</style></head><body><h2>SECURITY GROUP</h2><p><strong>Uşaq:</strong> '+name+' '+surname+' | <strong>Yaş:</strong> '+document.getElementById('childAge').value+' | <strong>Psixoloq:</strong> '+document.getElementById('specialist').value+' | <strong>Tarix:</strong> '+new Date().toLocaleString()+'</p><hr>'+content.innerHTML+'<div style="margin-top:25px;padding:18px;background:#f0f9f4;border-radius:32px;"><strong>🧾 Psixoloqun rəyi:</strong><br>'+comment.replace(/\n/g,'<br>')+'</div><div style="margin-top:25px"><strong>✍️ Psixoloqun imzası:</strong><br>'+(sigData ? '<img src="'+sigData+'" style="max-width:320px;height:auto;border-bottom:1px solid #333">' : '<div style="height:70px;border-bottom:1px solid #333;max-width:320px"></div>')+'<br><small>'+document.getElementById('specialist').value+' · '+new Date().toLocaleDateString()+'</small></div></body></html>';
             let blob = new Blob([finalHtml], {type:'text/html'});
             let a = document.createElement('a');
             a.href = URL.createObjectURL(blob);
